@@ -1,5 +1,27 @@
 <?xml version='1.0' encoding='utf-8'?>
 <rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0"><channel><title>SuperCmd Beta</title><item>
+<title>SuperCmd Beta 2.0.2-beta</title>
+<pubDate>Mon, 07 Dec 2026 17:16:37 +0000</pubDate>
+<sparkle:version>6</sparkle:version>
+<sparkle:shortVersionString>2.0.2-beta</sparkle:shortVersionString>
+<sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+<description>&lt;h1&gt;SuperCmd Beta 2.0.2-beta&lt;/h1&gt;
+&lt;p&gt;The beta of SuperCmd 2.0.2. It installs as SuperCmd Beta next to the stable app, with its own settings, clipboard and notes database, note pictures, extensions, file index and update feed, so your stable install stays untouched. Everything merged since 2.0.1 is in this build. Run one channel at a time for global hotkeys, the Hyper Key and browser sign-in. Apple silicon only, like the stable app.&lt;/p&gt;
+&lt;h2&gt;New Features&lt;/h2&gt;
+&lt;h3&gt;Search Files by What Is Inside&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Search Files can find PDFs, images, Word documents and text files by their content, not just their name: a described photo, a clause in a contract. Content matches are marked ✦.&lt;/li&gt;&lt;li&gt;It runs entirely on your Mac. Nothing is read until you add a folder in Settings → File Search → Semantic Search and download the model (865 MB, once).&lt;/li&gt;&lt;li&gt;You choose the file types: PDF, images, Word documents and plain text by default, and any other extension can be added.&lt;/li&gt;&lt;li&gt;Settings shows indexing progress, lets you pause it, and lists the index and the model with their size and a Delete button each.&lt;/li&gt;&lt;li&gt;The beta keeps its own index and shares the downloaded model with the stable app.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Dictation&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Press Escape to cancel a dictation. The recording is discarded and nothing is pasted.&lt;/li&gt;&lt;li&gt;Hover the dictation pill for a Cancel button, and a Finish button when dictation was started with the hotkey.&lt;/li&gt;&lt;li&gt;The Mac's audio fades out while the microphone is live and fades back when you finish. Settings → Dictation → Mute audio while dictating turns it off.&lt;/li&gt;&lt;li&gt;A new indicator at the text cursor: three small bars right after the caret show where the words will land, instead of the pill at the bottom of the screen. Turn it on in Settings → Dictation → Show indicator at the text cursor.&lt;/li&gt;&lt;li&gt;Voxtral Small Transcribe 3 is available as an OpenRouter dictation model.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Launcher&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;An app you just installed is the first row under Suggestions the next time you open the launcher.&lt;/li&gt;&lt;li&gt;Two new commands, Increase Volume by 5% and Decrease Volume by 5%, step the output volume and show the new level. Bind them to hotkeys for volume keys anywhere.&lt;/li&gt;&lt;/ul&gt;
+&lt;h3&gt;Notes&lt;/h3&gt;
+&lt;ul&gt;&lt;li&gt;Click a picture in a note to see it full size in Quick Look. Click it again, or press ESC or space, to close the preview.&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;Improvements&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;Idle memory is down from about 97 MB to about 37 MB, and opening Settings no longer leaves the app holding memory for the rest of the session.&lt;/li&gt;&lt;li&gt;Copying from the screenshot editor closes it when the capture has no annotations, so capture, copy, paste is one flow. An annotated capture stays open.&lt;/li&gt;&lt;li&gt;Switch Camera in Open Camera is now ⌘D. Its old shortcut, ⇧⌘S, collided with Read Aloud's hotkey and never reached the camera.&lt;/li&gt;&lt;li&gt;The Releases row in the menu bar menu opens the releases page.&lt;/li&gt;&lt;/ul&gt;
+&lt;h2&gt;Bug Fixes&lt;/h2&gt;
+&lt;ul&gt;&lt;li&gt;A floating note window could be resized down to a dot.&lt;/li&gt;&lt;li&gt;Delete Note from a note window's ⌘K menu showed its confirmation only the next time the launcher opened. It now appears in the note window.&lt;/li&gt;&lt;li&gt;Pinned screenshots could not be dragged on macOS 27.&lt;/li&gt;&lt;li&gt;Dictating while a Whisper model was still downloading crashed the app.&lt;/li&gt;&lt;li&gt;The Gemini extension's Ask About Screen Content failed with a "Failed to get screenshot" error.&lt;/li&gt;&lt;li&gt;Extensions that draw inline SVG pictures with transparent fills, such as Unicode Symbols Search, showed black tiles in grids, and list rows without an icon showed a grey dot.&lt;/li&gt;&lt;/ul&gt;</description>
+<enclosure url="https://github.com/SuperCmdLabs/supercmd-v2-releases/releases/download/beta-v2.0.2-beta-6/SuperCmd-Beta-2.0.2-beta-6.dmg" type="application/octet-stream" sparkle:edSignature="TVNrDbFOB4njbCT8uoyuO/gLOo50TLZMVxHlwpQ23Uw+fyLbPkAcnAx6FrLLbG/pdNKMC1fgdJOxYF5DDhy1AQ==" length="18760398" />
+</item><item>
 <title>SuperCmd Beta 2.0.1-beta</title>
 <pubDate>Sat, 21 Nov 2026 12:49:18 +0000</pubDate>
 <sparkle:version>5</sparkle:version>
