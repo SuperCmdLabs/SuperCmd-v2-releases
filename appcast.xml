@@ -3,6 +3,67 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.2</title>
+      <pubDate>Wed, 09 Dec 2026 21:56:47 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Search Files Reads What's Inside, Inspired by DigUp</h3>
+        <ul>
+          <li><strong>Search Files finds PDFs, images, Word documents and text files by their content</strong>, not just their name: a described photo, a clause in a contract. Content matches follow the name matches, marked ✦, with the page number and a short excerpt.</li>
+          <li><strong>Built on <a href="https://github.com/ARahim3/DigUp">DigUp</a>'s open-source engine, it runs entirely on your Mac.</strong> Nothing is read until you add a folder in Settings → File Search → Semantic Search and download the model (865 MB, once).</li>
+          <li>You choose the file types: PDF, images, Word documents and plain text by default, and any other extension can be added.</li>
+          <li>Settings shows indexing progress with Pause and Resume, and lists the index and the model with their size and a Delete button each.</li>
+        </ul>
+        <h3>Improvements</h3>
+        <ul>
+          <li><strong>SuperCmd uses about 30% less memory.</strong> A fresh launch holds about 58 MB instead of 77 MB with Liquid Glass, and about 37 MB with the Frosted style. Clipboard History, Snippets and Settings each take 25 to 40% less while open.</li>
+          <li><strong>The Extension Store opens instantly</strong> with the list it already has and refreshes in the background, instead of showing a spinner for up to 25 seconds once a day.</li>
+          <li><strong>Copying from the screenshot editor closes it</strong> when the capture has no annotations, so capture, copy, paste is one flow. An annotated capture stays open.</li>
+          <li><strong>Switch Camera in Open Camera is now ⌘D.</strong> Its old shortcut, ⇧⌘S, collided with Read Aloud's hotkey and never reached the camera.</li>
+          <li><strong>On a new install, pressing an app's shortcut while that app is in front hides it.</strong> Existing installs keep Cycle Windows. Change it in Settings → Applications → When Pressed Again.</li>
+          <li>The Releases item in the menu bar menu opens the releases page.</li>
+        </ul>
+        <h3>Dictation: Cancel, Quiet Audio and a Cursor Indicator</h3>
+        <ul>
+          <li><strong>Press Escape to cancel a dictation.</strong> The recording is discarded and nothing is pasted, even while it is transcribing. While you dictate, Escape goes to the dictation, not to the app in front.</li>
+          <li><strong>Hover the dictation pill for Cancel and Finish buttons.</strong> Finish shows when dictation was started with the hotkey; with hold-to-talk, releasing the key still finishes.</li>
+          <li><strong>Your Mac's audio fades out while the microphone is live</strong> and fades back when you finish. It is on by default: turn it off in Settings → Dictation → Mute audio while dictating, or with the new Toggle Mute Audio While Dictating command.</li>
+          <li><strong>A new indicator at the text cursor</strong>: three small bars right after the caret show where the words will land, instead of the pill at the bottom of the screen. Turn it on in Settings → Dictation → Show indicator at the text cursor.</li>
+          <li><strong>Voxtral Small Transcribe 3</strong> is available as an OpenRouter dictation model.</li>
+        </ul>
+        <h3>Minimized Windows in ⌥Tab</h3>
+        <ul>
+          <li><strong>Minimized windows now appear in the window switcher</strong>, after the open ones, with a dimmed preview and a small badge. Selecting one brings it back from the Dock.</li>
+          <li>Settings → Window Management → Window Switcher → Show Minimized Windows turns it off. It needs Accessibility permission.</li>
+        </ul>
+        <h3>New Apps First, Volume in 5% Steps</h3>
+        <ul>
+          <li><strong>An app you just installed is the first row under Suggestions</strong> the next time you open the launcher.</li>
+          <li><strong>Increase Volume by 5% and Decrease Volume by 5%</strong> step the output volume and show the new level. Bind them to hotkeys for volume keys anywhere.</li>
+        </ul>
+        <h3>Full-Size Pictures in Notes</h3>
+        <ul>
+          <li><strong>Click a picture in a note to see it full size in Quick Look.</strong> Click it again, or press ESC or Space, to close it.</li>
+        </ul>
+        <h3>Bug Fixes</h3>
+        <ul>
+          <li><strong>Search Files couldn't find a file you had just created</strong> for up to 10 minutes. It now shows up within seconds.</li>
+          <li><strong>Expanding a snippet left the snippet's text in Clipboard History.</strong></li>
+          <li><strong>The calculator ignored temperature units typed in lowercase</strong>: <code>72 f in c</code> and <code>72 f to celsius</code> returned no answer or a wrong one.</li>
+          <li><strong>Dictating while a Whisper model was still downloading crashed the app.</strong></li>
+          <li><strong>Extension commands that read the selected text</strong>, such as Google Search Selected Text, found nothing when run from the launcher in apps like Chrome. They only worked from a hotkey.</li>
+          <li>The Gemini extension's Ask About Screen Content failed with a "Failed to get screenshot" error.</li>
+          <li>Extensions that draw symbols as small pictures, such as Unicode Symbols Search, showed black tiles, and list rows without an icon showed a grey dot.</li>
+          <li>Delete Note from a note window's ⌘K menu showed its confirmation only the next time the launcher opened. It now appears in the note window, and a long note's title is shortened instead of filling it.</li>
+          <li>A floating note window could be resized down to a dot.</li>
+          <li>Pinned screenshots couldn't be dragged on macOS 27.</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.2/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="IspvnP09bPOaSojl/CikROWkxuWCkDnnu9M63LNBF+O9sZPSYrHd+3hf6hL/w4YspdKZ7gXFKQTBUjWnV5L2BQ==" length="18817821" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.1</title>
       <pubDate>Tue, 24 Nov 2026 21:19:36 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
