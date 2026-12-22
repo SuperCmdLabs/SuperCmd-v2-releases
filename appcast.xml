@@ -3,6 +3,71 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.4-beta.1</title>
+      <pubDate>Tue, 22 Dec 2026 12:42:00 GMT</pubDate>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>15</sparkle:version>
+      <sparkle:shortVersionString>2.0.4-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>This is a beta version. It has everything since 2.0.2, and it can be less stable than a regular release.</p>
+        <h3>Update Channel</h3>
+        <ul>
+          <li><strong>Settings → About has a new Update Channel menu: Stable or Beta.</strong> You are on Beta: you get new versions early, before they are released to everyone.</li>
+          <li>Choosing Stable keeps the version you have until a newer stable version is released.</li>
+          <li>The changelog marks beta versions with a BETA badge.</li>
+        </ul>
+        <h3>Dictation: AI Cleanup</h3>
+        <ul>
+          <li><strong>AI Cleanup tidies a finished dictation before it is typed</strong>: filler words and false starts removed, spoken corrections applied, punctuation fixed, and things said in a row set out as a list. It is off by default. Turn it on in Settings → Dictation and pick the model it uses.</li>
+          <li>Dictation no longer types where nothing takes text.</li>
+          <li><strong>Whisper Small starts sooner</strong> and no longer drops very short recordings.</li>
+        </ul>
+        <h3>Screenshots</h3>
+        <ul>
+          <li><strong>A capture now shows a small floating preview</strong> on the display it was taken on, instead of opening the editor. From it you can edit, copy or pin the capture. The app you captured keeps focus.</li>
+          <li><strong>Copy Text from Screen</strong>: select an area and its text is copied, with no screenshot saved.</li>
+          <li>Text recognition in screenshots and the clipboard follows your preferred languages, which improves mixed Japanese, Korean and Chinese text.</li>
+          <li>Blur in the screenshot editor is a real blur of the image, in the editor and in the exported picture.</li>
+          <li>The screenshot editor has a lighter toolbar that shows each action's shortcut on hover.</li>
+        </ul>
+        <h3>Extension Widgets</h3>
+        <ul>
+          <li><strong>Raycast extension widgets appear in the launcher</strong>, in a strip that scrolls with the results.</li>
+          <li>A list widget shows one item per page as a card, with page dots for the rest.</li>
+          <li>Settings → Widgets has a gallery and an editable preview, and widgets can be dropped into the strip's empty cells.</li>
+        </ul>
+        <h3>Stocks and Weather</h3>
+        <ul>
+          <li><strong>Type a company or a dollar-prefixed ticker, such as <code>$AAPL</code>, for a quote with an interactive chart</strong> in four ranges.</li>
+          <li><strong>Weather understands everyday phrasing</strong>: <code>weather sf</code>, <code>santa clara temperature</code>, <code>how hot is it in Delhi</code>.</li>
+        </ul>
+        <h3>Settings</h3>
+        <ul>
+          <li><strong>Settings has a redesigned navigation</strong> with Back and Forward, and each extension has its own page for configuration, commands and hotkeys.</li>
+          <li><strong>Export and import your settings and hotkeys as a JSON file</strong> in Settings → Advanced → Settings &amp; Hotkeys. Hotkeys are matched to the keyboard layout of the Mac that imports them. The same section has Clear All Hotkeys.</li>
+          <li>The Settings window reopens where you left it.</li>
+          <li>Appearance controls, Raycast import and first-run setup share the new Settings design.</li>
+        </ul>
+        <h3>Extensions</h3>
+        <ul>
+          <li><strong>Sign-in works for more extensions</strong>, and a sign-in stays alive between runs.</li>
+          <li><strong>Preferences that belong to a single command can be entered</strong>, in Settings and when the command first runs. Anybox's API key is one.</li>
+          <li>An extension's alert stays inside the panel however long its message is, and its buttons do what the extension asked. Alerts from commands with no view are shown too.</li>
+          <li>The confirmation dialog shows a list as a list.</li>
+          <li>ScreenOCR works: it failed every run with "Failed detecting text".</li>
+        </ul>
+        <h3>Bug Fixes</h3>
+        <ul>
+          <li><strong>The launcher could open somewhere you never put it</strong>, most often in Compact mode after a relaunch.</li>
+          <li>The Compact bar's size and layout could fall out of step.</li>
+          <li>The shortcut pill was missing from app and extension rows.</li>
+          <li>A failed update check showed "Up to date" instead of the error.</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.4-beta.1/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="QLEJmAAQ+7HuMFCoLdant22sgsJYNGx5pDaAuZwds0x8I9tNIE5ZlR0snQiGYbLZW0UDYoe9VKqYo66CwdWABg==" length="19438304" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.3</title>
       <pubDate>Tue, 22 Dec 2026 12:36:24 GMT</pubDate>
       <sparkle:version>14</sparkle:version>
