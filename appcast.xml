@@ -3,6 +3,28 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.3</title>
+      <pubDate>Tue, 22 Dec 2026 12:36:24 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>2.0.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Choose Your Update Channel</h3>
+        <ul>
+          <li><strong>Settings → About has a new Update Channel menu: Stable or Beta.</strong> Stable is what you have today, and nothing changes unless you switch.</li>
+          <li><strong>Beta gets new versions early</strong>, before they are released to everyone. Beta versions can be less stable.</li>
+          <li>Choosing Beta checks for a beta version straight away. Choosing Stable again keeps the version you have until a newer stable version is released.</li>
+          <li>The changelog shows beta versions only on the Beta channel, marked with a BETA badge.</li>
+        </ul>
+        <h3>Bug Fixes</h3>
+        <ul>
+          <li><strong>A failed update check showed "Up to date"</strong> instead of the error.</li>
+          <li>Check for Updates could stay on "Checking for updates…" when it was pressed during a background check.</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.3/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="Gyz1TreAg2DQxLtaX8sfdnv9/2zz/hcw6wIjMOEAtmpsMEuWpJ7+VP8H/Y3qNr1ndJyVezmXhMoct4G+irwlAw==" length="18588864" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.2</title>
       <pubDate>Wed, 09 Dec 2026 21:56:47 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
