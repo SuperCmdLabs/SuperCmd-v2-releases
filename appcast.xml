@@ -3,6 +3,29 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.4-beta.2</title>
+      <pubDate>Fri, 25 Dec 2026 20:04:59 GMT</pubDate>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>2.0.4-beta.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>This is a beta version. These are the changes since 2.0.4-beta.1, and it can be less stable than a regular release.</p>
+        <h3>Screenshots</h3>
+        <ul>
+          <li><strong>A pinned screenshot has its buttons back.</strong> Hover over a pin for Copy, Edit and Close. Edit opens the screenshot in the editor and closes the pin, and a pin that stays open is updated when its screenshot is edited.</li>
+          <li><strong>The preview that appears after a capture has a Close button</strong>, next to Copy, Edit and Pin to Screen.</li>
+          <li><strong>You choose what happens after a capture</strong> in Settings → Screenshots → After Capture: Show Preview, Copy to Clipboard, Open in Editor, Pin to Screen or Do Nothing. Each one is explained under the menu.</li>
+          <li>If the editor holds another screenshot with annotations you have not saved, Edit on a pin asks you to finish that one first.</li>
+        </ul>
+        <h3>Bug Fixes</h3>
+        <ul>
+          <li><strong>Opening Settings could push SuperCmd to 100% CPU</strong> and keep it there, with memory use climbing. It happened when Settings reopened on the Widgets page.</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.4-beta.2/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="gK+axIqOt6f2WmnEdBnQRqpSKoi4iQOCaK+zuLAWQOL+QUFEQGqEHAQ5/soxDtp1mn5SDRmLLGRDUvhDuUbuBw==" length="19444953" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.4-beta.1</title>
       <pubDate>Tue, 22 Dec 2026 12:42:00 GMT</pubDate>
       <sparkle:channel>beta</sparkle:channel>
