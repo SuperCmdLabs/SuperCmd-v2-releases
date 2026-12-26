@@ -24,7 +24,8 @@
         <h3>Extensions and Widgets</h3>
         <ul>
           <li><strong>Extension widgets appear in the launcher.</strong> Choose and arrange them in Settings → Widgets.</li>
-          <li><strong>More extensions work</strong>: sign-in works for more of them and stays signed in, and preferences for a single command can be entered.</li>
+          <li><strong>Sign-in now works for extensions that connect to these services</strong>: Airtable, Are.na, Bangumi, Basecamp, Confluence, Dropbox, Dub, Figma, Gumroad, Homey, Miro, Moneybird, MyAnimeList, Notion, Plane, Polar, Product Hunt, Reflect, TickTick, Timely, Todoist, Trakt, Unsplash, WakaTime, Wave, Webex, Webflow, Withings, WordPress.com and Yandex Smart Home. A sign-in stays alive between runs.</li>
+          <li>Preferences that belong to a single command can be entered.</li>
         </ul>
         <h3>Stocks and Weather</h3>
         <ul>
