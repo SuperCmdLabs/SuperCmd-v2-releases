@@ -3,6 +3,26 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.4-beta.4</title>
+      <pubDate>Sat, 26 Dec 2026 14:57:33 GMT</pubDate>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>2.0.4-beta.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>This beta includes the changes since 2.0.4-beta.3 and may be less stable than a regular release.</p>
+        <h3>Midnight Village</h3>
+        <ul>
+          <li><strong>The Christmas scene is now off by default.</strong> Turn it on in Settings → General → Appearance → Christmas Animation. If you saw it in 2.0.4-beta.3, it is off after this update until you turn it on.</li>
+        </ul>
+        <h3>Bug Fixes</h3>
+        <ul>
+          <li><strong>SuperCmd crashed right after launch on a macOS 27.2 beta.</strong> If that kept you from opening 2.0.3 or an earlier 2.0.4 beta, this version starts normally.</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.4-beta.4/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="Rw37GN1q8i/TVXH/zIIIj1ynp9AoYCaCDXru64+nsBNwHYZ0bpi6l0EWHpb2I8TOOliGfnUaML2iqMUuAH0wBA==" length="19713329" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.4-beta.3</title>
       <pubDate>Sat, 26 Dec 2026 13:15:10 GMT</pubDate>
       <sparkle:channel>beta</sparkle:channel>
