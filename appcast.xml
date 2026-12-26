@@ -3,6 +3,24 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.4-beta.3</title>
+      <pubDate>Sat, 26 Dec 2026 13:15:10 GMT</pubDate>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>2.0.4-beta.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>This beta includes the changes since 2.0.4-beta.2 and may be less stable than a regular release.</p>
+        <h3>Midnight Village</h3>
+        <ul>
+          <li><strong>Santa flies over the launcher</strong> from December 20 through January 1, with snow and stars above a village of warmly lit houses and trees. The flight plays at most once an hour while SuperCmd is running. With Reduce Motion on, the scene stays still.</li>
+          <li><strong>The village fades and softens</strong> as soon as you type or open another screen like Clipboard History. The snow and sleigh disappear to keep the list easy to read.</li>
+          <li><strong>To turn the scene off</strong>, run Disable Christmas Animation in the launcher or switch off Christmas Animation in Settings → General → Appearance.</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.4-beta.3/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="P7kk4tMGt0boyXRxEaX28Yq+xkGrY4RRhO729jr4xdViHZrH6Wiwv9zzE0UR2IcQExBlsMe5GPxLekLcHkVoDw==" length="19721352" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.4-beta.2</title>
       <pubDate>Fri, 25 Dec 2026 20:04:59 GMT</pubDate>
       <sparkle:channel>beta</sparkle:channel>
