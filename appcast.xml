@@ -3,6 +3,71 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.4</title>
+      <pubDate>Sat, 26 Dec 2026 15:09:26 GMT</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>2.0.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <h3>Midnight Village</h3>
+        <ul>
+          <li><strong>A Christmas scene for the launcher, off by default.</strong> Turn on Settings → General → Appearance → Christmas Animation and Santa flies over a snowy village of warmly lit houses, from December 20 through January 1.</li>
+          <li><strong>The village fades and softens</strong> as soon as you type or open another screen like Clipboard History, to keep the list easy to read. With Reduce Motion on, the scene stays still.</li>
+          <li>To turn it off again, use the same setting or run Disable Christmas Animation in the launcher.</li>
+        </ul>
+        <h3>Dictation: AI Cleanup</h3>
+        <ul>
+          <li><strong>AI Cleanup tidies a finished dictation before it is typed</strong>: filler words and false starts removed, spoken corrections applied, punctuation fixed, and things said in a row set out as a list. It is off by default. Turn it on in Settings → Dictation and pick the model it uses.</li>
+          <li>Dictation no longer types where nothing takes text.</li>
+          <li><strong>Whisper Small starts sooner</strong> and no longer drops very short recordings.</li>
+        </ul>
+        <h3>Screenshots</h3>
+        <ul>
+          <li><strong>A capture now shows a small floating preview</strong> on the display it was taken on, instead of opening the editor. From it you can copy, edit, pin or close the capture. The app you captured keeps focus.</li>
+          <li><strong>You choose what happens after a capture</strong> in Settings → Screenshots → After Capture: Show Preview, Copy to Clipboard, Open in Editor, Pin to Screen or Do Nothing. Each one is explained under the menu.</li>
+          <li><strong>A pinned screenshot has an Edit button</strong>, next to Copy and Close. Edit opens the screenshot in the editor and closes the pin.</li>
+          <li><strong>Copy Text from Screen</strong>: select an area and its text is copied, with no screenshot saved.</li>
+          <li>Text recognition in screenshots and the clipboard follows your preferred languages, which improves mixed Japanese, Korean and Chinese text.</li>
+          <li>Blur in the screenshot editor is a real blur of the image, in the editor and in the exported picture.</li>
+          <li>The screenshot editor has a lighter toolbar that shows each action's shortcut on hover.</li>
+        </ul>
+        <h3>Extension Widgets</h3>
+        <ul>
+          <li><strong>Extension widgets appear in the launcher</strong>, in a strip that scrolls with the results.</li>
+          <li>A list widget shows one item per page as a card, with page dots for the rest.</li>
+          <li>Settings → Widgets has a gallery and an editable preview, and widgets can be dropped into the strip's empty cells.</li>
+        </ul>
+        <h3>Stocks and Weather</h3>
+        <ul>
+          <li><strong>Type a company or a dollar-prefixed ticker, such as <code>$AAPL</code>, for a quote with an interactive chart</strong> in four ranges.</li>
+          <li><strong>Weather understands everyday phrasing</strong>: <code>weather sf</code>, <code>santa clara temperature</code>, <code>how hot is it in Delhi</code>.</li>
+        </ul>
+        <h3>Settings</h3>
+        <ul>
+          <li><strong>Settings has a redesigned navigation</strong> with Back and Forward, and each extension has its own page for configuration, commands and hotkeys.</li>
+          <li><strong>Export and import your settings and hotkeys as a JSON file</strong> in Settings → Advanced → Settings &amp; Hotkeys. Hotkeys are matched to the keyboard layout of the Mac that imports them. The same section has Clear All Hotkeys.</li>
+          <li>The Settings window reopens where you left it.</li>
+          <li>Appearance controls and first-run setup share the new Settings design.</li>
+        </ul>
+        <h3>Extensions</h3>
+        <ul>
+          <li><strong>Sign-in works for more extensions</strong>, and a sign-in stays alive between runs.</li>
+          <li><strong>Preferences that belong to a single command can be entered</strong>, in Settings and when the command first runs. Anybox's API key is one.</li>
+          <li>An extension's alert stays inside the panel however long its message is, and its buttons do what the extension asked. Alerts from commands with no view are shown too.</li>
+          <li>The confirmation dialog shows a list as a list.</li>
+          <li>ScreenOCR works: it failed every run with "Failed detecting text".</li>
+        </ul>
+        <h3>Bug Fixes</h3>
+        <ul>
+          <li><strong>SuperCmd crashed right after launch on a macOS 27.2 beta.</strong></li>
+          <li><strong>The launcher could open somewhere you never put it</strong>, most often in Compact mode after a relaunch.</li>
+          <li>The Compact bar's size and layout could fall out of step.</li>
+          <li>The shortcut pill was missing from app and extension rows.</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.4/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="PG8TmkvfiTl5TOZZBhaZDtbanAxFXQ70dBSzOLcMX9LHuRWmfoSAA3eOoG07JHMQA/uORLISaPBNa+Xp0Mq2CA==" length="19714197" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.4-beta.4</title>
       <pubDate>Sat, 26 Dec 2026 14:57:33 GMT</pubDate>
       <sparkle:channel>beta</sparkle:channel>
