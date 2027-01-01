@@ -3,6 +3,41 @@
   <channel>
     <title>SuperCmd</title>
     <item>
+      <title>SuperCmd 2.0.5-beta.1</title>
+      <pubDate>Fri, 01 Jan 2027 18:12:51 GMT</pubDate>
+      <sparkle:channel>beta</sparkle:channel>
+      <sparkle:version>21</sparkle:version>
+      <sparkle:shortVersionString>2.0.5-beta.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+        <p>This beta includes the changes since 2.0.4 and may be less stable than a regular release.</p>
+        <h3>Dictation: TinyASR</h3>
+        <ul>
+          <li><strong>TinyASR is a new on-device dictation engine.</strong> Its language packs are 35 to 50 MB each and cover more than 70 languages between them. Pick it in Settings → Dictation → Engine, choose a Language pack and download it.</li>
+          <li><strong>First-run setup offers TinyASR first</strong> when its pack covers your language, so dictation is ready after a download of about 40 MB.</li>
+        </ul>
+        <h3>Launcher Background</h3>
+        <ul>
+          <li><strong>Put your own image or GIF behind the launcher.</strong> Choose it in Settings → General → Appearance and set its opacity; the launcher's text and controls stay as they are.</li>
+          <li><strong>A GIF can loop, or play once each time the launcher opens</strong>, with the Loop GIF switch.</li>
+        </ul>
+        <h3>Extension Store</h3>
+        <ul>
+          <li><strong>The Store tells you when new extensions arrive.</strong> A banner shows how many are new, and clicking it lists only those.</li>
+        </ul>
+        <h3>Starting at Login</h3>
+        <ul>
+          <li><strong>SuperCmd starts in the background at login.</strong> The launcher stays closed until you press your hotkey.</li>
+          <li><strong>Opening SuperCmd while it is already running shows the launcher.</strong></li>
+        </ul>
+        <h3>Bug Fixes</h3>
+        <ul>
+          <li>A failed check for extension updates said "All extensions are up to date".</li>
+        </ul>
+]]></description>
+      <enclosure url="https://github.com/SuperCmdLabs/SuperCmd-v2-releases/releases/download/2.0.5-beta.1/SuperCmd.dmg" type="application/octet-stream" sparkle:edSignature="Uiz9/LvrC2xMQWLZS4W2JAm2LJFayu/ijY6D0nRSXfr58SU6lttACOiikFGNHpFu/vxwzhFu/gloYbphdOabBA==" length="20451615" />
+    </item>
+    <item>
       <title>SuperCmd 2.0.4</title>
       <pubDate>Sat, 26 Dec 2026 15:09:26 GMT</pubDate>
       <sparkle:version>20</sparkle:version>
